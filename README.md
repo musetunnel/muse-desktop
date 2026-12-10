@@ -6,6 +6,16 @@
 
 ---
 
+## Video Demo
+
+<video src="./muse-desktop-demo.mp4" controls width="100%" poster="./demo-preview.png"></video>
+
+[![Xem video demo Muse Desktop (1080p · 1:50)](./demo-preview.png)](./muse-desktop-demo.mp4)
+
+> [▶ Xem / Tải video demo đầy đủ (Full HD 1080p · 1:50 · Có thuyết minh tiếng Việt)](./muse-desktop-demo.mp4)
+
+---
+
 ## Tính năng nổi bật
 
 - **Đa tài khoản & Proxy độc lập:** Quản lý song song nhiều tài khoản Muse.ai, gắn HTTP/SOCKS5 proxy riêng từng tài khoản, tự động làm mới cookie, theo dõi Quota & Giới hạn trực tiếp từ Muse.
